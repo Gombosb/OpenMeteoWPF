@@ -6,11 +6,11 @@ using System.Threading.Tasks;
 
 namespace OpenMeteoWPF.Models
 {
-    public class WeeklyForecast
+    public class Hetnapos
     {
         public Hourly hourly { get; set; }
 
-        public WeeklyForecast(Hourly hourly)
+        public Hetnapos(Hourly hourly)
         {
             this.hourly = hourly;
         }
@@ -19,6 +19,7 @@ namespace OpenMeteoWPF.Models
     {
         public List<string> time { get; set; }
         public List<double> temperature_2m { get; set; }
+        public List<double> precipitation{get; set;}
     }
 
 }

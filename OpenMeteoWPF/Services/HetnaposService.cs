@@ -9,18 +9,19 @@ using System.Threading.Tasks;
 
 namespace OpenMeteoWPF.Services
 {
-    public static class WeeklyService
+    public static class HetnaposService
     {
         public static HttpClient client = new HttpClient();
-        public static async Task<WeeklyForecast> GetWeekly(String url)
+        public static async Task<Hetnapos> GetWeekly(String url)
         {
             try
             {
-                WeeklyForecast data = await client.GetFromJsonAsync<WeeklyForecast>(url);
+                Hetnapos data = await client.GetFromJsonAsync<Hetnapos>(url);
                 return data;
             }
             catch (OperationCanceledException ex)
             {
+                Console.WriteLine("Operation canceled: " + ex.Message);
                 return null;
             }
         }

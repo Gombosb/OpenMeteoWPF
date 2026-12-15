@@ -15,12 +15,16 @@
             <StackPanel Orientation="Vertical" VerticalAlignment="Top">
                 
                 <Label Content="Nap" Height="25" Width="50" VerticalAlignment="Center"/>
-                <ComboBox x:Name="nap" Height="20" Width="130" Margin="15"/>
+                <ComboBox x:Name="nap" Height="20" Width="130" Margin="15" SelectionChanged="napChanged"/>
 
                 <Label Content="Óra" Height="25" Width="50" VerticalAlignment="Center"/>
-                <ComboBox x:Name="ora" Height="20" Width="100" Margin="10"/>
+                <ComboBox x:Name="ora" Height="20" Width="100" Margin="10" SelectionChanged="oraChanged"/>
 
-                <Label x:Name="fok" Content="2.4 C" Height="50" Width="80" VerticalAlignment="Center" FontSize="30" FontWeight="Bold"/>
+                <Label x:Name="fok" Content="2.4 C" Height="50" Width="100" VerticalAlignment="Center" FontSize="30" FontWeight="Bold"/>
+
+                <Label x:Name="csapadek" Content="2.4 mm" Height="50" Width="120" VerticalAlignment="Center" FontSize="30" FontWeight="Bold"/>
+
+
             </StackPanel>
         </GroupBox>
     </Grid>
