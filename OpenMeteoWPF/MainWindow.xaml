@@ -13,7 +13,7 @@
         </Grid.ColumnDefinitions>
         <GroupBox Header="Hőmérséklet lekérése" Grid.Column="0" VerticalAlignment="Top">
             <StackPanel Orientation="Vertical" VerticalAlignment="Top">
-                
+
                 <Label Content="Nap" Height="25" Width="50" VerticalAlignment="Center"/>
                 <ComboBox x:Name="nap" Height="20" Width="130" Margin="15" SelectionChanged="napChanged"/>
 
@@ -25,6 +25,15 @@
                 <Label x:Name="csapadek" Content="2.4 mm" Height="50" Width="120" VerticalAlignment="Center" FontSize="30" FontWeight="Bold"/>
 
 
+            </StackPanel>
+        </GroupBox>
+        <GroupBox Header="Napszak mutató" Grid.Column="1" VerticalAlignment="Top">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="10">
+                <Ellipse x:Name="napszak" Width="60" Height="60" Stroke="Gray" StrokeThickness="1.5" Fill="Black" Margin="0,0,10,0"/>
+                <StackPanel>
+                    <Label x:Name="napkelLabel" Content="Napkelte: " Padding="0"/>
+                    <Label x:Name="napnyugLabel" Content="Napnyugta: " Padding="0"/>
+                </StackPanel>
             </StackPanel>
         </GroupBox>
     </Grid>
