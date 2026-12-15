@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace OpenMeteoWPF
+{
+    public class WeeklyForecast
+    {
+        public Hourly hourly { get; set; }
+
+        public WeeklyForecast(Hourly hourly)
+        {
+            this.hourly = hourly;
+        }
+    }
+    public class Hourly
+    {
+        public List<string> time { get; set; }
+        public List<int> temperature_2m { get; set; }
+    }
+
+}
